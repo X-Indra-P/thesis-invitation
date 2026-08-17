@@ -30,7 +30,7 @@ export function Location() {
 
       <div className="max-w-md mx-auto flex flex-col gap-4 relative z-10">
 
-        
+
         {/* Section Tag */}
         <div className="flex items-center gap-2">
           <MapPin className="w-4 h-4 text-[#8b1e2d]" />

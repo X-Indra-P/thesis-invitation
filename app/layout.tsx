@@ -18,8 +18,8 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "Akhirnya Nyampe Juga Di Titik Ini - Undangan Sidang Skripsi",
-  description: "Undangan Sidang Skripsi Interaktif",
+  title: "Saya akan lawan - Sidang Skripsi",
+  description: "Undangan Sidang Skripsi",
 };
 
 export default function RootLayout({
