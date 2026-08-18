@@ -48,7 +48,7 @@ export function Opening({ onOpen, guestName }: OpeningProps) {
       <div className="relative w-full max-w-md bg-[#fbf9f4] border-2 border-[#1b1c19] p-6 sm:p-8 my-auto shadow-[4px_4px_0px_0px_#1b1c19]">
         {/* Inner Dotted Boundary */}
         <div className="border border-dashed border-[#8b7171] p-6 sm:p-8 flex flex-col items-center text-center relative">
-          
+
           {/* Stamped Badge / Tag */}
           <div className="mb-4">
             <span className="bg-[#6b0119] text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 inline-block -rotate-1 shadow-sm">
@@ -61,13 +61,13 @@ export function Opening({ onOpen, guestName }: OpeningProps) {
 
           {/* Subheader annotation */}
           <p className="text-xs uppercase tracking-widest text-[#574142] font-semibold mb-2">
-            SINI LIHATIN GUE
+            DATENG GESSS
           </p>
 
           {/* Massive Display Title */}
           <h1 className="font-serif text-3xl sm:text-4xl font-extrabold text-[#1b1c19] leading-tight tracking-tight uppercase border-b-2 border-[#6b0119] pb-3 mb-4">
-            AKHIRNYA <br />
-            NYAMPE JUGA
+            WHENN YAAH <br />
+            TERJADI JUGA
           </h1>
 
           {/* Subtitle / Theme */}
@@ -77,7 +77,7 @@ export function Opening({ onOpen, guestName }: OpeningProps) {
 
           {/* Editorial Intro Text */}
           <p className="text-sm text-[#574142] leading-relaxed mb-3">
-            Setelah revisi berjilid-jilid... Cuma mau pamer dikit kalo gue udah sampe tahap ini.
+            Setelah revisi berjilid-jilid... Saya cuma mau pamer dikit kalo udah sampe tahap ini.
           </p>
 
           {/* Handwritten Annotation overlay */}
@@ -87,14 +87,14 @@ export function Opening({ onOpen, guestName }: OpeningProps) {
 
           {/* Student Name */}
           <div className="border-t border-b border-[#debfbf] py-2 w-full mb-6">
-            <h3 className="font-serif text-lg font-bold text-[#1b1c19] uppercase tracking-wider">
+            <h3 className="font-serif text-base font-bold text-[#1b1c19] uppercase tracking-wider">
               [{guestName || invitationData.student.name}]
             </h3>
           </div>
 
           {/* Handwritten revision note */}
           <p className="font-handwriting text-base text-[#8b1e2d] rotate-1 mb-4">
-            Setelah kira-kira 927x revisi (capek bgt)
+            Setelah kira-kira 927x revisi (capek bgt anyingg)
           </p>
 
           {/* Primary Action Button */}
@@ -104,13 +104,13 @@ export function Opening({ onOpen, guestName }: OpeningProps) {
             onClick={onOpen}
             className="w-full bg-[#6b0119] text-white py-3.5 px-6 font-bold text-sm uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-[#8b1e2d] transition-colors border border-[#1b1c19] shadow-[2px_2px_0px_0px_#1b1c19] cursor-pointer"
           >
-            <span>GAS BUKA UNDANGAN</span>
+            <span>AWAS MELEDAK</span>
             <ArrowRight className="w-4 h-4" />
           </motion.button>
 
           {/* Under button joke */}
           <p className="font-handwriting text-sm text-[#574142] mt-3">
-            SERIUSAN, KLIK AJA.
+            KLIK AJA, GAK GIGIT KOK
           </p>
 
         </div>

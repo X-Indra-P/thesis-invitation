@@ -33,21 +33,20 @@ export function Greeting() {
         </p>
 
         {/* Big Editorial Headline */}
-        <h2 className="font-serif text-3xl sm:text-4xl font-extrabold text-[#6b0119] leading-tight tracking-tight uppercase">
-          AKHIRNYA NYAMPE JUGA DI TITIK INI.
+        <h2 className="font-serif text-3xl sm:text-2xl font-extrabold text-[#6b0119] leading-tight tracking-tight uppercase">
+          Ingat datang saya gapunya temen lagi takut sepi.
         </h2>
 
         {/* Main Body Paragraph */}
-        <p className="text-sm sm:text-base text-[#574142] leading-relaxed font-sans mt-1">
-          {invitationData.personalMessage ||
-            "Dengan rasa lega dan sedikit darah-keringat di dalamnya, gue mengundang lo semua buat hadir di perjuangan terakhir gue di kampus."}
+        <p className="text-sm sm:text-sm text-[#574142] leading-relaxed font-sans mt-1">
+          {"Dengan rasa lega dan sedikit keringat, tolong hadir di perjuangan terakhir ini gess."}
         </p>
 
         {/* Handwritten bottom annotation with coffee icon hint */}
         <div className="mt-2 flex items-center gap-2 self-end text-right">
           <span className="text-xs text-[#8b1e2d]">☕</span>
           <p className="font-handwriting text-sm text-[#8b1e2d] rotate-1">
-            ditunggu traktiran kopi paska lulus
+            ditunggu traktiran kopinya kawan
           </p>
         </div>
       </div>

@@ -33,23 +33,24 @@ export function StudentProfile() {
         <div className="relative group">
           {/* Shadow Box */}
           <div className="absolute inset-0 bg-[#8b1e2d] translate-x-2 translate-y-2 border border-[#1b1c19]" />
-          
+
           {/* Main Photo Card */}
-          <div className="relative w-44 h-56 bg-gray-200 border-2 border-[#1b1c19] overflow-hidden flex items-center justify-center grayscale contrast-125">
-            {/* Grayscale Student Silhouette / Placeholder */}
-            <div className="w-full h-full bg-[#30312e] text-[#f2f1ec] flex flex-col items-center justify-center p-4 text-center">
-              <span className="font-serif text-5xl font-extrabold text-[#debfbf]">
-                {student.nickname[0]}
-              </span>
-              <span className="text-[10px] font-mono tracking-widest mt-2 uppercase text-[#debfbf]">
-                [FOTO MAHASISWA]
-              </span>
-            </div>
+          <div className="relative w-44 h-56 border-2 border-[#1b1c19] overflow-hidden bg-gray-200">
+            <Image
+              src={student.avatarUrl}
+              alt={student.name}
+              fill
+              className="object-cover"
+              sizes="176px"
+              priority
+            />
           </div>
+
+
 
           {/* Handwritten Annotation over Photo */}
           <div className="absolute -top-3 -right-4 bg-[#6b0119] text-white text-[10px] font-bold px-2 py-0.5 shadow rotate-3 border border-[#1b1c19]">
-            SIAP_TEMPUM_2026
+            SIAP TEMPUR
           </div>
         </div>
 

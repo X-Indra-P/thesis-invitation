@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { invitationData } from "@/data/invitation";
+import { span } from "framer-motion/client";
 
 export function ThesisInfo() {
   const { thesis } = invitationData;
@@ -31,19 +32,16 @@ export function ThesisInfo() {
 
         {/* Card Frame with Hard Border */}
         <div className="border-2 border-[#1b1c19] p-6 bg-[#fbf9f4] shadow-[4px_4px_0px_0px_#1b1c19] relative">
-          
+
           {/* Header Bar within Card */}
           <div className="flex justify-between items-center border-b border-[#1b1c19] pb-2 mb-4">
-            <span className="text-[10px] font-mono uppercase tracking-widest text-[#8b1e2d] font-bold border border-[#8b1e2d] px-1.5 py-0.5">
-              VER: 1.0
-            </span>
             <span className="text-[10px] font-mono text-[#574142]">
-              DOK: SKRIPSI_FINAL_V99.PDF
+              DOK: SKRIPSI_FIX_V99.PDF
             </span>
           </div>
 
           {/* Massive Thesis Title Headline */}
-          <h3 className="font-serif text-xl sm:text-2xl font-extrabold text-[#1b1c19] uppercase leading-snug tracking-tight mb-4 text-center">
+          <h3 className="font-serif text-xl sm:text-xl font-extrabold text-[#1b1c19] uppercase leading-snug tracking-tight mb-4 text-center">
             [{thesis.title}]
           </h3>
 

@@ -66,6 +66,7 @@ export default function Home() {
           <MusicPlayer isPlaying={isPlaying} onToggle={toggleMusic} />
         </div>
       )}
+
     </main>
   );
 }

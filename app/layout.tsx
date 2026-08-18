@@ -18,9 +18,29 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://thesis-invitation.vercel.app"),
   title: "Saya akan lawan - Sidang Skripsi",
   description: "Undangan Sidang Skripsi",
+
+  icons: {
+    icon: "/FotoDipa.jpeg",
+    shortcut: "/FotoDipa.jpeg",
+    apple: "/FotoDipa.jpeg",
+  },
+  openGraph: {
+    title: "Saya akan lawan - Sidang Skripsi",
+    description: "Undangan Sidang Skripsi",
+    images: [
+      {
+        url: "/FotoDipa.jpeg",
+        width: 800,
+        height: 800,
+        alt: "Undangan Sidang Skripsi",
+      },
+    ],
+  },
 };
+
 
 export default function RootLayout({
   children,

@@ -21,8 +21,8 @@ export function EventDetails() {
         <Image
           src="/assetanggur.png"
           alt="Grape illustration"
-          width={150}
-          height={150}
+          width={90}
+          height={90}
           className="object-contain -rotate-12"
         />
       </div>
@@ -41,7 +41,7 @@ export function EventDetails() {
       <div className="max-w-md mx-auto relative flex flex-col gap-6 z-10">
         {/* Giant Number Accent in background */}
         <div className="absolute right-0 top-0 font-serif text-8xl font-black text-[#debfbf]/30 select-none pointer-events-none -z-0">
-          01
+
         </div>
 
         {/* Top Annotation */}
@@ -73,13 +73,13 @@ export function EventDetails() {
         <div className="border-t border-[#1b1c19] pt-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 relative z-10">
           <div>
             <p className="font-mono text-base font-bold text-[#1b1c19] uppercase">
-              10:00 WITA
+              16:00 WITA
             </p>
-            <p className="text-xs text-[#574142]">Tepat waktu ya, jangan ngaret.</p>
+            <p className="text-xs text-[#574142]">Tepat waktu ya, jangan ngaret!!!</p>
           </div>
 
-          <div className="bg-[#f5f3ee] border border-[#1b1c19] p-2 text-[11px] font-handwriting text-[#8b1e2d] rotate-1">
-            Doain dosen pembimbingnya gak keliru jadwal.
+          <div className="bg-[#f5f3ee] border border-[#1b1c19] p-2 text-[14px] font-handwriting text-[#8b1e2d] rotate-2">
+            Doain gess biar gak di bantaii.
           </div>
         </div>
       </div>

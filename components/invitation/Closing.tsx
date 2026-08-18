@@ -33,7 +33,7 @@ export function Closing() {
         <div className="w-12 h-0.5 bg-[#8b1e2d] my-2" />
 
         <p className="text-[11px] font-mono text-gray-400">
-          © {new Date().getFullYear()} {invitationData.student.name} — ALL RIGHTS RESERVED
+          © {new Date().getFullYear()} {invitationData.student.name}
         </p>
       </div>
     </footer>
