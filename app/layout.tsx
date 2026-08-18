@@ -23,16 +23,16 @@ export const metadata: Metadata = {
   description: "Undangan Sidang Skripsi",
 
   icons: {
-    icon: "/FotoDipa.jpeg",
-    shortcut: "/FotoDipa.jpeg",
-    apple: "/FotoDipa.jpeg",
+    icon: "/dipa.png",
+    shortcut: "/dipa.png",
+    apple: "/dipa.png",
   },
   openGraph: {
     title: "Saya akan lawan - Sidang Skripsi",
     description: "Undangan Sidang Skripsi",
     images: [
       {
-        url: "/FotoDipa.jpeg",
+        url: "/dipa.png",
         width: 800,
         height: 800,
         alt: "Undangan Sidang Skripsi",
